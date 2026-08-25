@@ -1,94 +1,31 @@
-<!--타이틀 부분-->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=Lee%20Readme&fontSize=90" />
-</div>
+## 안녕하세요, 이지훈입니다 👋
 
-<!--내용 부분-->
-<h3 align="center">✨ Tech Stack ✨</h3>
-<table>
-    <tr>
-        <td>사용언어</td>
-        <td>
-            <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=Java&logoColor=white"/>
-            <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=TypeScript&logoColor=white"/>
-            <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white"/>
-            <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=HTML5&logoColor=white"/>
-            <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=CSS3&logoColor=white"/>
-        </td>
-    </tr>
-      <tr>
-        <td>프레임워크</td>
-        <td>
-            <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=Spring&logoColor=white"/>
-            <img src="https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-            <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white"/>
-            <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-            <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
-        </td>
-    </tr>
-    <tr>
-        <td>라이브러리</td>
-        <td>
-            <img src="https://img.shields.io/badge/axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white"/>
-            <img src="https://img.shields.io/badge/BootStrap-7952B3?style=for-the-badge&logo=BootStrap&logoColor=white"/>
-            <img src="https://img.shields.io/badge/Chart.js-F5788D?style=for-the-badge&logo=Chart.js&logoColor=white"/>
-            <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white"/>
-            <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=Swagger&logoColor=black"/>
-            <img src="https://img.shields.io/badge/send%20email-4285F4?style=for-the-badge&logo=Gmail&logoColor=white"/>
-            <img src="https://img.shields.io/badge/PDF-E34F26?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white"/>
-            <img src="https://img.shields.io/badge/Security-FF0000?style=for-the-badge&logo=Secure&logoColor=white"/>
-            <img src="https://img.shields.io/badge/Lombok-FF4500?style=for-the-badge&logo=lombok&logoColor=white"/>
-            <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
-        </td>
-    </tr>
-    <tr>
-        <td>데이터베이스</td>
-        <td>
-            <img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-            <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=MariaDB&logoColor=white"/>
-            <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=Oracle&logoColor=white"/>
-        </td>
-    </tr>
-    <tr>
-        <td>협업도구</td>
-        <td>
-            <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=Git&logoColor=white"/>
-            <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=GitHub&logoColor=white"/>
-            <img src="https://img.shields.io/badge/Notion-F3F3F3?style=for-the-badge&logo=Notion&logoColor=black"/>
-            <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=Figma&logoColor=white"/>
-            <img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white"/>
-          <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=Discord&logoColor=white"/>
-<img src="https://img.shields.io/badge/Zoom-2D8CFF?style=for-the-badge&logo=Zoom&logoColor=white"/>
-        </td>
-    </tr>
-    <tr>
-        <td>DevOps 도구</td>
-        <td>
-            <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white"/>
-            <img src="https://img.shields.io/badge/Docker%20Hub-2496ED?style=for-the-badge&logo=Docker&logoColor=white"/>
-            <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=Amazon%20AWS&logoColor=white"/>
-            <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=Jenkins&logoColor=white"/>
-        </td>
-    </tr>
-</table>
+**Solve for X** — 개인과 작은 팀의 반복 문제를 소프트웨어로 번역하는 1인 문제 해결 스튜디오를 운영합니다.
 
-<br>
+### 🚀 지금 보실 수 있는 것
 
-<h3 align="center">📚 Studying 📚</h3>
-<div align="center">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>&nbsp
-  <img src="https://img.shields.io/badge/MSA-FF6F00?style=for-the-badge"/>&nbsp
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=Flutter&logoColor=white"/>
-</div>
+| | |
+|---|---|
+| 🌐 **포트폴리오 사이트** | [dlwlgnsrhy.github.io/llm-wiki-pages](https://dlwlgnsrhy.github.io/llm-wiki-pages/) |
+| 📖 **Journey — 22개월 전체 여정** | [기획서.hwp에서 App Store 판매중까지](https://dlwlgnsrhy.github.io/llm-wiki-pages/journey/) |
+| 🏪 **Case 1** | [기획서 → App Store 판매중 (READY_FOR_SALE)](https://dlwlgnsrhy.github.io/llm-wiki-pages/case-1-from-hwp-to-appstore/) |
+| 🏢 **Case 2** | [1인 회사 ERP — 189커밋, 어드민 16화면](https://dlwlgnsrhy.github.io/llm-wiki-pages/case-2-one-person-company-erp/) |
+| 🤖 **Case 3** | [멀티에이전트 5부서 제도 설계](https://dlwlgnsrhy.github.io/llm-wiki-pages/case-3-multi-agent-departments/) |
+| ⚙️ **Case 4** | [App Store 심사 자동화 (ASC API)](https://dlwlgnsrhy.github.io/llm-wiki-pages/case-4-appstore-automation/) |
+| 🔄 **Case 5** | [지식 플라이휠 — 위키가 스스로 도는 구조](https://dlwlgnsrhy.github.io/llm-wiki-pages/case-5-knowledge-flywheel/) |
+| 📚 **Projects** | [8개 프로젝트 카탈로그](https://dlwlgnsrhy.github.io/llm-wiki-pages/projects-catalog/) |
 
-<br>
+### 📊 숫자로 보는 기록 (2026-08-25 실측)
 
-<h3 align="center">📫 Contact 📫</h3>
-<div align="center">
-  <a href="https://blog.naver.com/dlwlgnsrhy">
-    <img src="https://img.shields.io/badge/Naver%20Blog-03C75A?style=for-the-badge&logo=Naver&logoColor=white" />&nbsp
-  </a>
-  <a href="mailto:dlwlgnsrhy@gmail.com">
-    <img src="https://img.shields.io/badge/dlwlgnsrhy@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>&nbsp
-  </a>
-</div>
+- **640+ 189 62 391** — 4개 저장소의 커밋 (Solve-for-X · sfx-web-services · llm-wiki · browser-harness)
+- **22개월** 연속 활동 (2024-11 첫 커밋 ~)
+- **App Store 판매중** — Moon Whisper (심사 제출 ASC API 자동화)
+- **264개** 위키 문서 → 화면·검색·공개로 자동 파생
+- **5부서** 멀티에이전트 조직 운영 (사람 승인 게이트 6종)
+
+### 🛠 기술
+
+`TypeScript/Next.js 16` `Flutter` `Spring Boot/JPA` `PostgreSQL` `Node.js` `Docker` `GitHub Actions` `Python` `FTS5` `CDP/브라우저 자동화` `멀티 에이전트 오케스트레이션`
+
+---
+*모든 기록은 근거(커밋·이슈·수치)와 함께 공개 사이트에서 확인할 수 있습니다.*
